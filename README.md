@@ -1,0 +1,66 @@
+# 🧩 Awesome Cursor Coding Plugins
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
+
+A curated list of the best Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code.
+
+## Why This List
+
+Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 20 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
+
+## Contents
+
+- Coding Workflows
+- Build and Ship
+- Research, Debug and Data
+- Design, Memory and Review
+- Contributing
+- License
+
+## Coding Workflows
+
+| Plugin | What it does |
+| --- | --- |
+| [Thermos](https://github.com/cursor/plugins/tree/main/thermos) | Deep branch review plugin that audits a diff for bugs, security issues and code quality with parallel subagents. |
+| [pstack](https://github.com/cursor/plugins/tree/main/pstack) | Rigorous agent workflows from a Cursor engineer that help you write less, higher quality code. |
+| [Orchestrate](https://github.com/cursor/plugins/tree/main/orchestrate) | Fans a large task out across parallel Cursor cloud agents with planners, workers and verifiers. |
+| [Cursor Team Kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit) | Team workflows for CI, code review, shipping, local automation and verification. |
+| [Superpowers](https://github.com/obra/superpowers) | Agentic skills framework with planning, test-driven development and debugging workflows for coding agents. |
+| [Advisor](https://github.com/cursor/plugins/tree/main/advisor) | Lets the agent consult a stronger second model before major decisions, when stuck, and before declaring done. |
+
+## Build and Ship
+
+| Plugin | What it does |
+| --- | --- |
+| [Create Plugin](https://github.com/cursor/plugins/tree/main/create-plugin) | Scaffolds and validates new Cursor plugins so they are ready for the marketplace. |
+| [Cursor SDK](https://github.com/cursor/plugins/tree/main/cursor-sdk) | Helps you build apps, scripts and automations with the Cursor TypeScript SDK. |
+| [GitHub](https://cursor.com/marketplace/github) | Official GitHub plugin to manage repos, issues, pull requests and Actions from Cursor. |
+| [Playwright](https://cursor.com/marketplace/playwright) | Lets the agent navigate, click, screenshot and test your app in a real browser. |
+| [Vercel](https://cursor.com/marketplace/vercel) | Build and deploy web apps and agents on Vercel, with deploys, env vars and platform skills. |
+
+## Research, Debug and Data
+
+| Plugin | What it does |
+| --- | --- |
+| [Firecrawl](https://cursor.com/marketplace/firecrawl) | Web search, scraping and crawling that gives the agent live web data in clean Markdown. |
+| [Chrome DevTools for Agents](https://cursor.com/marketplace/devtools-for-agents) | Real browser debugging with console, network and performance checks for agent-built code. |
+| [Sentry](https://cursor.com/marketplace/sentry) | Brings production errors into Cursor so the agent can debug and fix issues with full context. |
+| [Supabase](https://cursor.com/marketplace/supabase) | Works with Supabase tables and queries, with Postgres best practices for your agent. |
+| [Agent Compatibility](https://github.com/cursor/plugins/tree/main/agent-compatibility) | Scores how well your repo holds up under agent workflows and lists the highest-leverage fixes. |
+
+## Design, Memory and Review
+
+| Plugin | What it does |
+| --- | --- |
+| [Figma](https://cursor.com/marketplace/figma) | Turns Figma designs into code and pushes UI back to Figma from Cursor. |
+| [Linear](https://cursor.com/marketplace/linear) | Brings Linear issues and projects into Cursor so the agent works from real tickets. |
+| [Supermemory](https://github.com/supermemoryai/cursor-supermemory) | Persistent memory for Cursor that recalls project context across sessions. |
+| [PR Review Canvas](https://github.com/cursor/plugins/tree/main/pr-review-canvas) | Renders a pull request diff as a review canvas grouped by importance, core logic first. |
+
+## Contributing
+
+Contributions are welcome. Please add one clean line per entry, use a real link that loads, and keep descriptions short. Use hyphen - instead of em dash. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[CC0-1.0](LICENSE)
