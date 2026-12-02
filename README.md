@@ -1,6 +1,6 @@
 # 🧩 Awesome Cursor Coding Plugins
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-23-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
 
 A curated list of the best Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code.
 
@@ -47,8 +47,14 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [Sentry](https://cursor.com/marketplace/sentry) | Brings production errors into Cursor so the agent can debug and fix issues with full context. |
 | [Supabase](https://cursor.com/marketplace/supabase) | Works with Supabase tables and queries, with Postgres best practices for your agent. |
 | [Agent Compatibility](https://github.com/cursor/plugins/tree/main/agent-compatibility) | Scores how well your repo holds up under agent workflows and lists the highest-leverage fixes. |
+| [NVIDIA DOCA](https://cursor.com/marketplace/nvidia/nvidia-doca) | NVIDIA DOCA skills for developing, deploying, operating and debugging applications on BlueField DPUs and ConnectX networking devices. |
+| [NVIDIA TAO](https://cursor.com/marketplace/nvidia/nvidia-tao-toolkit) | NVIDIA TAO skill bank for model training, data processing, application workflows, AutoML and platform execution. |
+| [NVIDIA FLARE](https://cursor.com/marketplace/nvidia/nvidia-nvflare) | NVIDIA FLARE skills for federated learning conversion, job diagnosis, federated statistics and Auto-FL optimisation. |
 
 ## Design, Memory and Review
+
+
+
 
 | Plugin | What it does |
 | --- | --- |
