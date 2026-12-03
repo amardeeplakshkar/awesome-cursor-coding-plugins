@@ -6,7 +6,7 @@ A curated list of the best Cursor coding plugins for AI coding agents - plugins 
 
 ## Why This List
 
-Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 20 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
+Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 23 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
