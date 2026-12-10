@@ -1,12 +1,12 @@
 # 🧩 Awesome Cursor Coding Plugins
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-26-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-27-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
 
 A curated list of the best Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code.
 
 ## Why This List
 
-Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 26 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
+Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 27 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -65,6 +65,7 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [Linear](https://cursor.com/marketplace/linear) | Brings Linear issues and projects into Cursor so the agent works from real tickets. |
 | [Supermemory](https://github.com/supermemoryai/cursor-supermemory) | Persistent memory for Cursor that recalls project context across sessions. |
 | [PR Review Canvas](https://github.com/cursor/plugins/tree/main/pr-review-canvas) | Renders a pull request diff as a review canvas grouped by importance, core logic first. |
+| [Paper](https://paper.design/) | HTML and CSS design canvas with a hosted MCP plugin so Cursor can read, edit and turn designs into code - free plan with 100 MCP tool calls a week. |
 
 ## Contributing
 
