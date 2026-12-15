@@ -1,12 +1,12 @@
 # 🧩 Awesome Cursor Coding Plugins
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
 
 A curated list of the best Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code.
 
 ## Why This List
 
-Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 31 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
+Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 33 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -57,6 +57,8 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [NVIDIA FLARE](https://cursor.com/marketplace/nvidia/nvidia-nvflare) | NVIDIA FLARE skills for federated learning conversion, job diagnosis, federated statistics and Auto-FL optimisation. |
 | [Rootly](https://docs.rootly.com/integrations/agent-plugins) | Incident response plugin for Cursor with MCP, commands, agents, rules and skills for incidents, on-call, retrospectives and deploy checks. |
 | [Apiiro Guardian](https://github.com/apiiro/marketplace) | Application security skills, hooks and MCP tools that help Cursor find and fix code risks, secrets and vulnerable dependencies. |
+| [Wolfram](https://cursor.com/marketplace/cursor/wolfram) | Get computed answers from WolframAlpha, run Wolfram Language code and search Wolfram documentation from Cursor. |
+| [NVIDIA BioNeMo](https://github.com/NVIDIA/skills) | NVIDIA BioNeMo skills for biomolecular research - structure prediction, docking, generative chemistry, genomics and protein design. |
 
 ## Design, Memory and Review
 
