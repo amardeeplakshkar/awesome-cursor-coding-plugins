@@ -1,12 +1,12 @@
 # 🧩 Awesome Cursor Coding Plugins
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-33-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-35-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
 
 A curated list of the best Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code.
 
 ## Why This List
 
-Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 33 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
+Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 35 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -59,6 +59,7 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [Apiiro Guardian](https://github.com/apiiro/marketplace) | Application security skills, hooks and MCP tools that help Cursor find and fix code risks, secrets and vulnerable dependencies. |
 | [Wolfram](https://cursor.com/marketplace/cursor/wolfram) | Get computed answers from WolframAlpha, run Wolfram Language code and search Wolfram documentation from Cursor. |
 | [NVIDIA BioNeMo](https://github.com/NVIDIA/skills) | NVIDIA BioNeMo skills for biomolecular research - structure prediction, docking, generative chemistry, genomics and protein design. |
+| [Shipbook](https://shipbook.io) | Connects Cursor to real application logs so the agent can investigate errors, search logs and fix bugs from the editor - free plan, no credit card needed. |
 
 ## Design, Memory and Review
 
@@ -72,6 +73,7 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [Supermemory](https://github.com/supermemoryai/cursor-supermemory) | Persistent memory for Cursor that recalls project context across sessions. |
 | [PR Review Canvas](https://github.com/cursor/plugins/tree/main/pr-review-canvas) | Renders a pull request diff as a review canvas grouped by importance, core logic first. |
 | [Paper](https://paper.design/) | HTML and CSS design canvas with a hosted MCP plugin so Cursor can read, edit and turn designs into code - free plan with 100 MCP tool calls a week. |
+| [cocomem](https://github.com/cocoindex-io/cocomem) | Free open-source search over past Cursor, Claude Code and Codex sessions on your machine, so the agent can find earlier fixes and decisions - macOS and Linux only. |
 
 ## Contributing
 
