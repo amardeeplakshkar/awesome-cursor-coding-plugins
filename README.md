@@ -66,6 +66,7 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 
 
 
+
 | Plugin | What it does |
 | --- | --- |
 | [Figma](https://cursor.com/marketplace/figma) | Turns Figma designs into code and pushes UI back to Figma from Cursor. |
