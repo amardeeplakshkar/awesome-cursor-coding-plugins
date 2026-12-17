@@ -1,12 +1,12 @@
 # 🧩 Awesome Cursor Coding Plugins
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-35-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-36-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
 
 A curated list of the best Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code.
 
 ## Why This List
 
-Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 35 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
+Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 36 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -26,8 +26,8 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [Orchestrate](https://github.com/cursor/plugins/tree/main/orchestrate) | Fans a large task out across parallel Cursor cloud agents with planners, workers and verifiers. |
 | [Cursor Team Kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit) | Team workflows for CI, code review, shipping, local automation and verification. |
 | [Superpowers](https://github.com/obra/superpowers) | Agentic skills framework with planning, test-driven development and debugging workflows for coding agents. |
-| [Advisor](https://github.com/cursor/plugins/tree/main/advisor) | Lets the agent consult a stronger second model before major decisions, when stuck, and before declaring done. |
-| [Nightshift](https://github.com/orwa-mahmoud/nightshift) | Long-running coding shifts with a punch list, recovery and receipts per item |
+| [Advisor](https://github.com/cursor/plugins/tree/main/advisor) | Lets the agent consult a stronger second model before major decisions, when stuck, and before declaring work done. |
+| [Nightshift](https://github.com/orwa-mahmoud/nightshift) | Long-running coding shifts with a punch list, recovery and receipts per item. |
 
 ## Build and Ship
 
@@ -39,7 +39,7 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [Playwright](https://cursor.com/marketplace/playwright) | Lets the agent navigate, click, screenshot and test your app in a real browser. |
 | [Vercel](https://cursor.com/marketplace/vercel) | Build and deploy web apps and agents on Vercel, with deploys, env vars and platform skills. |
 | [WordPress Studio](https://wordpress.studio/agents/) | Build, design and manage WordPress sites from Cursor - create local sites, preview them and publish to WordPress.com - free and open source. |
-| [Emailit](https://emailit.com/docs/mcp/cursor/) | Cursor Marketplace plugin that lets the agent send email, set up domains, manage templates and debug deliveries through the hosted Emailit MCP server - free plan with 3,000 emails a month |
+| [Emailit](https://emailit.com/docs/mcp/cursor/) | Cursor Marketplace plugin that lets the agent send email, set up domains, manage templates and debug deliveries through the hosted Emailit MCP server - free plan with 3,000 emails a month. |
 | [Postman Orbit](https://www.buildwithorbit.ai/) | Free API discovery for Cursor agents that finds public endpoints and generates integration instructions - no sign-up needed. |
 | [Redocly](https://cursor.com/marketplace/cursor/redocly) | Write, lint and document APIs with skills for Redocly CLI, lint rules and docs projects, plus live search across the Redocly docs. |
 
@@ -54,17 +54,15 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [Agent Compatibility](https://github.com/cursor/plugins/tree/main/agent-compatibility) | Scores how well your repo holds up under agent workflows and lists the highest-leverage fixes. |
 | [NVIDIA DOCA](https://cursor.com/marketplace/nvidia/nvidia-doca) | NVIDIA DOCA skills for developing, deploying, operating and debugging applications on BlueField DPUs and ConnectX networking devices. |
 | [NVIDIA TAO](https://cursor.com/marketplace/nvidia/nvidia-tao-toolkit) | NVIDIA TAO skill bank for model training, data processing, application workflows, AutoML and platform execution. |
-| [NVIDIA FLARE](https://cursor.com/marketplace/nvidia/nvidia-nvflare) | NVIDIA FLARE skills for federated learning conversion, job diagnosis, federated statistics and Auto-FL optimisation. |
+| [NVIDIA FLARE](https://cursor.com/marketplace/nvidia/nvidia-nvflare) | NVIDIA FLARE skills for federated learning conversion, job diagnosis, federated statistics and AutoML optimisation. |
 | [Rootly](https://docs.rootly.com/integrations/agent-plugins) | Incident response plugin for Cursor with MCP, commands, agents, rules and skills for incidents, on-call, retrospectives and deploy checks. |
-| [Apiiro Guardian](https://github.com/apiiro/marketplace) | Application security skills, hooks and MCP tools that help Cursor find and fix code risks, secrets and vulnerable dependencies. |
-| [Wolfram](https://cursor.com/marketplace/cursor/wolfram) | Get computed answers from WolframAlpha, run Wolfram Language code and search Wolfram documentation from Cursor. |
+| [Apiiro Guardian](https://cursor.com/marketplace/apiiro/marketplace) | Application security skills, hooks and MCP tools that help Cursor find and fix code risks, secrets and vulnerable dependencies. |
+| [Wolfram](https://cursor.com/marketplace/wolfram) | Get computed answers from WolframAlpha, run Wolfram Language code and search Wolfram documentation from Cursor. |
 | [NVIDIA BioNeMo](https://github.com/NVIDIA/skills) | NVIDIA BioNeMo skills for biomolecular research - structure prediction, docking, generative chemistry, genomics and protein design. |
 | [Shipbook](https://shipbook.io) | Connects Cursor to real application logs so the agent can investigate errors, search logs and fix bugs from the editor - free plan, no credit card needed. |
+| [Polymarket](https://github.com/cursor/plugins/tree/main/third_party/polymarket) | Live prediction-market data in your agent - odds, order books, trades and holders, read-only with no account |
 
 ## Design, Memory and Review
-
-
-
 
 | Plugin | What it does |
 | --- | --- |
