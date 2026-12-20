@@ -1,8 +1,8 @@
 # 🧩 Awesome Cursor Coding Plugins
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-36-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
 
-A curated list of 36 Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code. Every entry is verified before listing.
+A curated list of 38 Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code. Every entry is verified before listing.
 
 ## Why This List
 
@@ -11,9 +11,9 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 ## Contents
 
 - [Coding Workflows (7)](#coding-workflows)
-- [Build and Ship (9)](#build-and-ship)
+- [Build and Ship (10)](#build-and-ship)
 - [Research, Debug and Data (14)](#research-debug-and-data)
-- [Design, Memory and Review (6)](#design-memory-and-review)
+- [Design, Memory and Review (7)](#design-memory-and-review)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -42,7 +42,8 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [WordPress Studio](https://wordpress.studio/agents/) | Build, design and manage WordPress sites from Cursor - create local sites, preview them and publish to WordPress.com - free and open source. |
 | [Emailit](https://emailit.com/docs/mcp/cursor/) | Cursor Marketplace plugin that lets the agent send email, set up domains, manage templates and debug deliveries through the hosted Emailit MCP server - free plan with 3,000 emails a month. |
 | [Postman Orbit](https://www.buildwithorbit.ai/) | Free API discovery for Cursor agents that finds public endpoints and generates integration instructions - no sign-up needed. |
-| [Redocly](https://cursor.com/marketplace/cursor/redocly) | Write, lint and document APIs with skills for Redocly CLI, lint rules and docs projects, plus live search across the Redocly docs. |
+| [Redocly](https://cursor.com/marketplace/cursor/redocly) | Write, lint and document APIs with skills for Redocly CLI, lint rules and docs projects, plus live search across the Redocly docs. 
+| [Flinger](https://flinger.ai) | Puts apps your coding agent built online with a database, sign-in and a real address, then tests every update and checks your data daily - free plan with 3 apps and no card. |
 
 ## Research, Debug and Data
 
@@ -72,7 +73,8 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [Supermemory](https://github.com/supermemoryai/cursor-supermemory) | Persistent memory for Cursor that recalls project context across sessions. |
 | [PR Review Canvas](https://github.com/cursor/plugins/tree/main/pr-review-canvas) | Renders a pull request diff as a review canvas grouped by importance, core logic first. |
 | [Paper](https://paper.design/) | HTML and CSS design canvas with a hosted MCP plugin so Cursor can read, edit and turn designs into code - free plan with 100 MCP tool calls a week. |
-| [cocomem](https://github.com/cocoindex-io/cocomem) | Free open-source search over past Cursor, Claude Code and Codex sessions on your machine, so the agent can find earlier fixes and decisions - macOS and Linux only. |
+| [cocomem](https://github.com/cocoindex-io/cocomem) | Free open-source search over past Cursor, Claude Code and Codex sessions on your machine, so the agent can find earlier fixes and decisions - macOS and Linux only. 
+| [Tseha](https://tseha.io) | Serves your team's coding standards, component rules and architectural guidelines to Cursor and other coding agents over MCP, so the agent follows your conventions - free Starter plan, no card. |
 
 ## Related Lists
 
