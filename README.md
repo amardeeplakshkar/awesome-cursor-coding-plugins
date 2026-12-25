@@ -1,16 +1,16 @@
 # 🧩 Awesome Cursor Coding Plugins
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-39-blue.svg)](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins)
 
-A curated list of 38 Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code. Every entry is verified before listing.
+A curated list of 39 Cursor coding plugins for AI coding agents - plugins that help Cursor write, review, debug and ship better code. Every entry is verified before listing.
 
 ## Why This List
 
-Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 38 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
+Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers into one install for the Cursor AI code editor. The Cursor marketplace already has hundreds of plugins, so this list keeps it simple: 39 Cursor coding plugins that help with real coding work, from code review and parallel agents to browser testing, deploys and design to code. It focuses on coding plugins, not every marketplace integration. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
-- [Coding Workflows (7)](#coding-workflows)
+- [Coding Workflows (8)](#coding-workflows)
 - [Build and Ship (10)](#build-and-ship)
 - [Research, Debug and Data (14)](#research-debug-and-data)
 - [Design, Memory and Review (7)](#design-memory-and-review)
@@ -29,6 +29,7 @@ Cursor plugins bundle skills, rules, agents, commands, hooks and MCP servers int
 | [Superpowers](https://github.com/obra/superpowers) | Agentic skills framework with planning, test-driven development and debugging workflows for coding agents. |
 | [Advisor](https://github.com/cursor/plugins/tree/main/advisor) | Lets the agent consult a stronger second model before major decisions, when stuck, and before declaring done. |
 | [Nightshift](https://github.com/orwa-mahmoud/nightshift) | Long-running coding shifts with a punch list, recovery and receipts per item. |
+| [agent-engineer](https://github.com/sarthakrastogi/agent-engineer) | Free open-source plugin with 15 skills, 5 subagents and 6 hooks that turns Cursor and other coding agents into a careful senior AI engineer. |
 
 ## Build and Ship
 
